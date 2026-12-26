@@ -1,3 +1,11 @@
+<!-- brand:top -->
+![Top-Down Template: Start your top-down game here.](.github/banner.png)
+
+![Godot 4.8](https://img.shields.io/badge/Godot-4.8-009b4c?labelColor=2e2e2e&logo=godotengine&logoColor=white) ![language GDScript](https://img.shields.io/badge/language-GDScript-009b4c?labelColor=2e2e2e) ![license MIT](https://img.shields.io/badge/license-MIT-009b4c?labelColor=2e2e2e)
+
+**[Portfolio](https://sen.duckenclaw.eu/portfolio/godot-game-kit)**
+<!-- /brand:top -->
+
 # Top-Down Godot Template
 
 A top-down starter for **Godot 4**, built on the shared
@@ -156,3 +164,11 @@ godot --headless --path . --script tests/test_topdown.gd   # expects RESULT: 0 f
 ## License
 
 MIT — see [LICENSE](LICENSE). The HeroKnight art keeps its own licence (see Credits).
+
+<!-- brand:end -->
+---
+
+<a href="https://sen.duckenclaw.eu"><img src=".github/duckclaw-icon.png" width="40" alt="DuckenClaw"></a>
+
+Made by [DuckenClaw](https://sen.duckenclaw.eu), game developer and designer. More projects in my [portfolio](https://sen.duckenclaw.eu/portfolio).
+<!-- /brand:end -->
